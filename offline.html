@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Você está offline — Sorriso Supermercado</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #FFFBF6;
+            color: #3A2E26;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 24px;
+            text-align: center;
+        }
+        .card { max-width: 380px; }
+        .icon-mark {
+            width: 84px; height: 84px; border-radius: 24px; margin: 0 auto 24px;
+            background: linear-gradient(145deg, #FF7A1A, #E85D04);
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 10px 30px rgba(232,93,4,0.3);
+        }
+        .icon-mark svg { width: 46px; height: 46px; }
+        h1 { font-size: 1.4rem; margin-bottom: 10px; color: #241B14; }
+        p { color: #96887C; font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px; }
+        button {
+            background: linear-gradient(135deg, #FF7A1A, #E85D04);
+            color: white; border: none; padding: 14px 28px; border-radius: 999px;
+            font-size: 0.95rem; font-weight: 700; cursor: pointer;
+            box-shadow: 0 6px 16px rgba(232,93,4,0.28);
+        }
+        button:hover { filter: brightness(1.05); }
+        .hint { margin-top: 18px; font-size: 0.8rem; color: #B8A99B; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="icon-mark">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 10 Q12 18 19 10" stroke="white" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                <path d="M7 6 Q8.5 4 10 6" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M14 6 Q15.5 4 17 6" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
+            </svg>
+        </div>
+        <h1>Você está sem conexão</h1>
+        <p>Não conseguimos carregar essa página porque seu dispositivo está offline. Assim que a conexão voltar, é só tentar de novo.</p>
+        <button onclick="location.reload()">Tentar novamente</button>
+        <div class="hint">Páginas que você já visitou continuam disponíveis offline.</div>
+    </div>
+</body>
+</html>
